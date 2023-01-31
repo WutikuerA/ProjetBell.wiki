@@ -1,6 +1,6 @@
 # How to launch the app?
 In the root folder **/ProjetBell** there is a **docker-compose.yml**, in which all the stacks are configured, simply execute the commande
-`docker compose up` to launch it. Normally the front end web app will be accessible from `http://localhost:4200/`. Of course, we will need [Docker desktop](https://www.docker.com/products/docker-desktop/) to excute the command.
+`docker compose up` to launch it. Normally the front end web app will be accessible from `http://localhost:4200/`. Of course, we will need [Docker desktop](https://www.docker.com/products/docker-desktop/) to excute the command. The data migration towards the database should be executed automatic during the first launch. The database connection is binded with the windows authentication so no user creation is needed. 
 
 # What is the app?
 It's small webapp to provide a simple asset creation/edition and invoice generation service. It's created with ASP.NET core 6, Angular 15 as it's front end, SQL server for the database.
